@@ -1,43 +1,43 @@
 const defaultGalleryPhotos = [
   {
-    title: "06.30 WIB: Berkumpul & pengarahan awal study tour",
-    url: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=82",
+    title: "Menjelajahi rak koleksi & miniatur emiten di galeri BEI",
+    url: "assets/galeri-01.jpg",
   },
   {
-    title: "Perjalanan rombongan menuju gedung BEI Jakarta",
-    url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=82",
+    title: "Kutipan motivasi literasi keuangan di ruang edukasi BEI",
+    url: "assets/galeri-02.jpg",
   },
   {
-    title: "Kedatangan di kawasan SCBD Bursa Efek Indonesia",
-    url: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=82",
+    title: "Suasana aula utama BEI dengan layar IDX Composite",
+    url: "assets/galeri-03.jpg",
   },
   {
-    title: "Suasana ruang edukasi & pemaparan pasar modal",
-    url: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=82",
+    title: "Instalasi grafik perbandingan pertumbuhan investasi 10 tahun",
+    url: "assets/galeri-04.jpg",
   },
   {
-    title: "Penjelasan saham & cara kerja perdagangan efek",
-    url: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=82",
+    title: "Miniatur emiten tercatat (IPO) di Bursa Efek Indonesia",
+    url: "assets/galeri-05.jpg",
   },
   {
-    title: "Mengenal indeks dan sektor saham tercatat di BEI",
-    url: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=82",
+    title: "Foto bersama guru dan siswa di ruang pamer pasar modal",
+    url: "assets/galeri-06.jpg",
   },
   {
-    title: "Sesi tanya jawab bersama narasumber BEI",
-    url: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=82",
+    title: "Pemaparan materi indeks saham dunia & IHSG oleh tim BEI",
+    url: "assets/galeri-07.jpg",
   },
   {
-    title: "Mencatat poin penting selama sesi materi",
-    url: "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=82",
+    title: "Papan digital IDX Composite & grafik perdagangan harian",
+    url: "assets/galeri-08.jpg",
   },
   {
-    title: "Praktik membaca data saham di Aplikasi IDX",
-    url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=82",
+    title: "Layar interaktif Indeks Saham Dunia (DJIA & IHSG)",
+    url: "assets/galeri-09.jpg",
   },
   {
-    title: "Penutup kunjungan & dokumentasi bersama",
-    url: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=82",
+    title: "Rombongan siswa tiba di pintu masuk gedung BEI",
+    url: "assets/galeri-10.jpg",
   },
 ];
 
